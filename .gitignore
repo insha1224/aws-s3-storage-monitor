@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Generated reports (keep the reports folder)
+reports/*.csv
+!reports/.gitkeep
+
+# Local/editor files
+.vscode/
+.idea/
+.DS_Store
